@@ -53,7 +53,7 @@ void enterStudent(Student &student)
     student.total = 0;
     for (int i = 0; i < 4; i++)
     {
-        student.total += student.score[i];
+        student.total = student.total + student.score[i];
     }
 
     student.average = student.total / 4;
@@ -98,7 +98,7 @@ int main()
         {
             cin.clear();
             cin.ignore(1000, '\n');
-            cout << "Wrong Number Error 202" << endl;
+            cout << "Wrong Number Error 404" << endl;
             continue;
         }
 
@@ -207,7 +207,7 @@ int main()
         }
         else
         {
-            cout << "Wrong Number Error 202" << endl;
+            cout << "Wrong Number Error 404" << endl;
         }
 
     } while (choice != 7);
