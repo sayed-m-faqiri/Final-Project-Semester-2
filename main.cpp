@@ -23,7 +23,7 @@ bool readScore(double &score)
         return false;
     }
     return true;
-}
+};
 
 int findStudent(Student students[], int count, int id)
 {
@@ -33,7 +33,7 @@ int findStudent(Student students[], int count, int id)
             return i;
     }
     return -1;
-}
+};
 
 void enterStudent(Student &student)
 {
@@ -66,7 +66,7 @@ void enterStudent(Student &student)
         student.result = "B";
     else
         student.result = "A";
-}
+};
 
 void showStudent(Student &student)
 {
@@ -75,7 +75,7 @@ void showStudent(Student &student)
          << " | total Score : " << student.total
          << " | Average : " << student.average
          << " | Result : " << student.result << endl;
-}
+};
 
 int main()
 {
